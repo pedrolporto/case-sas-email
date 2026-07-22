@@ -1,0 +1,18 @@
+# Configuração exclusivamente conceitual. Não corresponde a nomes de variáveis,
+# contas, caminhos, horários ou serviços do ambiente real.
+processo:
+  agenda: "intervalo-controlado"
+  impedir_execucao_concorrente: true
+  timeout_segundos: 900
+etapas:
+  - leitura
+  - classificacao
+  - geracao
+  - publicacao
+segredos:
+  origem: "cofre-ou-ambiente-seguro"
+  nunca_registrar_em_log: true
+publicacao:
+  exigir_arquivo_validado: true
+  usar_destino_autorizado: true
+
